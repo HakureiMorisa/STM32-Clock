@@ -1,0 +1,35 @@
+# Keil编译输出
+MDK-ARM/Clock/
+*.o
+*.d
+*.crf
+*.axf
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+*.dep
+*.lnp
+*.sct
+*.htm
+*.iex
+*.plg
+*.bak
+*.uvguix.*
+
+# CubeMX缓存
+.mxproject
+
+#编辑器/系统
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+#其他构建目录
+build/
+Debug/
+Release/
+obj/
